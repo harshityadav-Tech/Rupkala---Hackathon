@@ -4,8 +4,8 @@
 
 **Bringing India’s handcrafted heritage from local workshops to the world.**
 
-[![Live Website](https://rupkala.netlify.app/)
-[![GitHub Repository](https://github.com/harshityadav-Tech/Rupkala---Hackathon)
+[![Live Website](https://img.shields.io/badge/Explore%20Live-rupkala.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://rupkala.netlify.app/)
+[![GitHub Repository](https://img.shields.io/badge/Source%20Code-Rupkala---Hackathon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshityadav-Tech/Rupkala---Hackathon)
 
 </div>
 
