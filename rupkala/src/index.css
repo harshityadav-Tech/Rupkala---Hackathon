@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  :root {
+    --maroon-primary: #801B2B;
+    --maroon-dark: #52101B;
+    --forest-green: #2D5A47;
+    --antique-gold: #D4AF37;
+    --antique-gold-dark: #C59B27;
+    --terracotta: #C85A32;
+    --parchment-base: #FAF6F0;
+    --parchment-card: #FFFFFF;
+    --charcoal-text: #2B1E16;
+  }
+
+  body {
+    background-color: #FAF6F0;
+    color: #2B1E16;
+    font-family: 'Outfit', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle Handcrafted Paper & Edge Indian Miniature Art System */
+.heritage-bg-system {
+  position: fixed;
+  inset: 0;
+  background-image: url('/images/indian_art_bg.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  transition: opacity 0.5s ease-in-out;
+}
+
+/* Radial Mask ensuring clear spacious center for modern UI cards */
+.heritage-bg-overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(250, 246, 240, 0.78) 0%,
+    rgba(250, 246, 240, 0.88) 55%,
+    rgba(245, 239, 235, 0.95) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Palace Entrance Navbar Style */
+.palace-navbar {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 4px 20px -4px rgba(43, 30, 22, 0.06);
+}
+
+/* Modern Heritage Cards (70% SaaS Cleanliness, 30% Heritage Warmth) */
+.heritage-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 218, 200, 0.85);
+  box-shadow: 0 4px 16px -2px rgba(43, 30, 22, 0.04);
+  transition: all 0.24s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.heritage-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(212, 175, 55, 0.55);
+  box-shadow: 0 12px 28px -4px rgba(128, 27, 43, 0.08), 0 2px 8px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* Heritage Arch Framing */
+.arch-frame {
+  position: relative;
+  border-radius: 1.5rem;
+}
+
+.arch-frame::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+  border-radius: 9999px;
+}
+
+/* Verified Artisan Trust Badge */
+.verified-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: rgba(45, 90, 71, 0.08);
+  border: 1px solid rgba(45, 90, 71, 0.25);
+  color: #234E3D;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.2rem 0.6rem;
+  font-size: 0.72rem;
+}
+
+/* AI Sparkle Badge (Intelligent, Human, Non-Robotic) */
+.ai-sparkle-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(128, 27, 43, 0.08) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #801B2B;
+  font-weight: 700;
+  border-radius: 9999px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.72rem;
+}
+
+/* Custom Artisan Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(250, 246, 240, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 9999px;
+  border: 2px solid #FAF6F0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #801B2B;
+}
+
+/* Sound Wave Voice Visualizer Bars */
+.sound-bar {
+  animation: soundWave 1.2s ease-in-out infinite alternate;
+}
+.sound-bar:nth-child(2) { animation-delay: 0.15s; }
+.sound-bar:nth-child(3) { animation-delay: 0.3s; }
+.sound-bar:nth-child(4) { animation-delay: 0.45s; }
+.sound-bar:nth-child(5) { animation-delay: 0.6s; }
+.sound-bar:nth-child(6) { animation-delay: 0.75s; }
+.sound-bar:nth-child(7) { animation-delay: 0.9s; }
+
+@keyframes soundWave {
+  0% { height: 6px; }
+  50% { height: 32px; }
+  100% { height: 12px; }
+}
+
+/* Glassmorphism with Indian Sandalwood & Gold Aesthetics */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(229, 218, 200, 0.85);
+  box-shadow: 0 8px 24px -4px rgba(43, 30, 22, 0.05);
+}
+
+.glass-panel-subtle {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 218, 200, 0.6);
+}
+
+.glass-header {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.glass-dark {
+  background: rgba(43, 30, 22, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+/* Artisan Card Hover & Pulse */
+.artisan-card-hover {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.artisan-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px -6px rgba(128, 27, 43, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.04);
+  border-color: rgba(212, 175, 55, 0.6);
+}
+
+/* Gold Shimmer Effect for Badges and Buttons */
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(212, 175, 55, 0.1) 0%,
+    rgba(212, 175, 55, 0.35) 50%,
+    rgba(212, 175, 55, 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
